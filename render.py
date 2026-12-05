@@ -298,7 +298,7 @@ def scene_heat(d, x, y, w, h):
          outline=(190, 170, 150), width=1)
     rect(d, (tx + 2.4, y + 12, tx + 6.6, y + h - 12), fill=RED)
     ellipse(d, (tx - 3, y + h - 17, tx + 12, y + h - 2), fill=RED)
-    text(d, x + w - 8, y + 10, "40°C+", font(SERIF_B, 17), fill=RED,
+    text(d, x + w - 8, y + 10, "41.7°C", font(SERIF_B, 17), fill=RED,
          anchor="ra")
 
 
@@ -431,16 +431,16 @@ SMALL = [
          src="Transport Ministry · Reuters", status="CONFIRMED"),
     dict(n=8, scene=scene_heat, kicker="AUSTRALIA · WEATHER",
          head="Sydney's first big heatwave",
-         body="Total fire bans across Greater Sydney; west past 40°C.",
-         src="BoM · Reuters", status="CONFIRMED"),
+         body="Total fire bans; Sydney Airport 41.7°C, city 40.3°C.",
+         src="ABC · BoM", status="OFFICIAL"),
     dict(n=9, scene=scene_chip, kicker="UNITED STATES · TECH",
          head="AI stocks slide on OpenAI report",
-         body="WSJ: revenue ~20% below internal goal, near $50bn "
-              "annualised.",
-         src="WSJ · Reuters", status="CONFIRMED"),
+         body="WSJ: revenue ~20% below goal; Nasdaq -2.4%, "
+              "Nvidia -7.8%.",
+         src="WSJ · AP", status="CONFIRMED"),
     dict(n=10, scene=scene_chart_down, kicker="S. KOREA · MARKETS",
          head="Kospi tumbles 5.01%",
-         body="Closes at 5,241.55; Samsung -6.07%, SK hynix -6.28%.",
+         body="Peak +2.98%, closes 5,241.55; Samsung -6.07%.",
          src="Yonhap · Korea JoongAng", status="CONFIRMED"),
     dict(n=11, scene=scene_bars, kicker="UNITED STATES · JOBS",
          head="US payrolls shrink by 6,000",
@@ -462,7 +462,7 @@ BRIEFS = [
     ("CHESS", "Game 9 drawn; Sindarov leads 5½–3½", "FIDE"),
     ("US", "Bolton jailed 6 months, $2.25m fine", "AP"),
     ("PAPUA", "Police say 62 dead, 11,111 displaced", "Reuters"),
-    ("AUSTRALIA", "Court: Woolworths misled on prices", "ACCC"),
+    ("AUSTRALIA", "Woolworths: court loss, 14M-record hack", "AAP"),
     ("VENEZUELA", "González home after 27 months exile", "AP"),
     ("SPACE", "Falcon 9 lifts CHORUS pair, 12:55 UTC", "Spaceflight Now"),
     ("AUSTRALIA", "Monash IVF patient data copied", "AAP"),
