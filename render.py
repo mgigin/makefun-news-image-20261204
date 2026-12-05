@@ -139,10 +139,10 @@ def scene_kyiv(d, x, y, w, h):
     line(d, [(fx, y + 6), (fx, y + h - 4)], fill=(200, 200, 200), width=1.6)
     rect(d, (fx + 1, y + 16, fx + 34, y + 24), fill=(0, 91, 187))
     rect(d, (fx + 1, y + 24, fx + 34, y + 32), fill=(255, 213, 0))
-    text(d, fx + 42, y + 17, "13 candles, 13 lives", font(SANS_SB, 10),
+    text(d, fx + 42, y + 17, "14 candles, 14 lives", font(SANS_SB, 10),
          fill=(235, 230, 215))
     # candles row
-    for i in range(13):
+    for i in range(14):
         cx = x + 36 + i * 13.5
         if cx > x + w - 14:
             break
@@ -388,12 +388,12 @@ def scene_summit(d, x, y, w, h):
 
 LEADS = [
     dict(n=1, scene=scene_kyiv, kicker="UKRAINE · WAR",
-         head="Kyiv holds a day of mourning for 13 killed",
+         head="Kyiv holds a day of mourning for 14 killed",
          body="Flags at half-mast, entertainment cancelled, after "
               "Russian strikes on 2–3 Dec hit homes and an Obolon "
               "shopping centre.",
-         why="13 civilians killed in two days of strikes on the capital.",
-         src="Kyiv City Administration · Reuters", status="CONFIRMED"),
+         why="Prosecutors put the two-day toll at 14 killed, 88 injured.",
+         src="Kyiv Prosecutor · Reuters", status="CONFIRMED"),
     dict(n=2, scene=scene_india, kicker="INDIA · ECONOMY",
          head="India surprises with a half-point rate hike",
          body="The Reserve Bank lifted its repo rate to 6%, more than "
@@ -479,7 +479,7 @@ BRIEFS = [
 ]
 
 STATS = [
-    ("13", "civilians mourned in Kyiv"),
+    ("14", "civilians mourned in Kyiv"),
     ("6.00%", "India repo, +0.50 pt"),
     ("-6K", "US November payrolls"),
     ("-5.01%", "Kospi close on Friday"),
